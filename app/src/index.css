@@ -1,35 +1,36 @@
 ﻿@import 'tailwindcss';
 
 @theme {
-  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --font-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, 'Times New Roman', serif;
-  /* Classic navy scale: replaces Tailwind's teal everywhere it is used */
-  --color-teal-50: #eef3fa;
-  --color-teal-100: #dbe6f4;
-  --color-teal-200: #b9cce6;
-  --color-teal-300: #8eaad2;
-  --color-teal-400: #5f82b5;
-  --color-teal-500: #3b5f96;
-  --color-teal-600: #1f4478;
-  --color-teal-700: #17365f;
-  --color-teal-800: #102a4c;
-  --color-teal-900: #0b1f3a;
-  --color-teal-950: #06142a;
-  --color-brand-50: #eef3fa;
-  --color-brand-100: #dbe6f4;
-  --color-brand-500: #3b5f96;
-  --color-brand-600: #1f4478;
-  --color-brand-700: #17365f;
-  /* Deep navy ink for navigation and splash */
-  --color-ink-800: #12294a;
-  --color-ink-900: #0a1a30;
-  --color-ink-950: #050e1d;
+  --font-sans: 'Outfit', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Bodoni Moda', 'Playfair Display', Georgia, 'Times New Roman', serif;
+  /* Coral scale: the app's classes still say "teal", so redefining the scale here recolours every button, link and highlight at once.
+     500-800 are the accent coral (buttons use 700/800, text accents use 800); 50-300 are soft tints for backgrounds. */
+  --color-teal-50: #FFF1EC;
+  --color-teal-100: #FFE0D6;
+  --color-teal-200: #FFC2AE;
+  --color-teal-300: #FF9A7B;
+  --color-teal-400: #FF7A55;
+  --color-teal-500: #F4623A;
+  --color-teal-600: #EC5A32;
+  --color-teal-700: #E4512A;
+  --color-teal-800: #C2411C;
+  --color-teal-900: #8F2D14;
+  --color-teal-950: #4A150A;
+  --color-brand-50: #FFF1EC;
+  --color-brand-100: #FFE0D6;
+  --color-brand-500: #F4623A;
+  --color-brand-600: #EC5A32;
+  --color-brand-700: #E4512A;
+  /* Near-black navy inks used by the sidebar, splash and dark surfaces */
+  --color-ink-800: #101c3a;
+  --color-ink-900: #0b1226;
+  --color-ink-950: #060a14;
 }
 
 body {
   margin: 0;
-  background: #f6f3ec;
-  color: #0f1c33;
+  background: #05080f;
+  color: #0b1226;
   font-family: var(--font-sans);
 }
 
@@ -49,20 +50,20 @@ h1::after {
   height: 3px;
   margin-top: 0.55rem;
   border-radius: 2px;
-  background: linear-gradient(90deg, #c9a24d, #e8cf8a);
+  background: linear-gradient(90deg, #FF7A55, #F2E8DA);
 }
-.st-hero h1::after { background: linear-gradient(90deg, #e8cf8a, rgba(232, 207, 138, 0)); }
+.st-hero h1::after { background: linear-gradient(90deg, #F2E8DA, rgba(242, 232, 218, 0)); }
 
 :focus-visible {
-  outline: 2px solid #b8902c;
+  outline: 2px solid #F4623A;
   outline-offset: 2px;
 }
 
 /* ---------- Splash screen ---------- */
 .st-splash {
   background:
-    radial-gradient(60rem 40rem at 50% 38%, rgba(95, 130, 181, 0.28), transparent 60%),
-    linear-gradient(160deg, var(--color-ink-950), var(--color-ink-900) 55%, #12305a);
+    radial-gradient(60rem 40rem at 50% 38%, rgba(242, 232, 218, 0.28), transparent 60%),
+    linear-gradient(160deg, var(--color-ink-950), var(--color-ink-900) 55%, #16275a);
   transition: opacity 0.6s ease, transform 0.6s ease;
 }
 .st-splash-out {
@@ -83,7 +84,7 @@ h1::after {
   }
 }
 .st-gold-text {
-  background: linear-gradient(100deg, #f6e8b1 0%, #d4af37 35%, #9a7424 60%, #ecd58a 100%);
+  background: linear-gradient(100deg, #FBF6EE 0%, #FF7A55 35%, #F4623A 60%, #F2E8DA 100%);
   background-size: 220% 100%;
   -webkit-background-clip: text;
   background-clip: text;
@@ -116,15 +117,15 @@ h1::after {
   position: absolute;
   inset: -14px;
   border-radius: 9999px;
-  border: 1px solid rgba(212, 175, 55, 0.35);
-  border-top-color: rgba(236, 213, 138, 0.95);
+  border: 1px solid rgba(242, 232, 218, 0.35);
+  border-top-color: rgba(242, 232, 218, 0.95);
   border-right-color: transparent;
   animation: st-spin 3.2s linear infinite;
 }
 .st-orbit-2 {
   inset: -26px;
-  border-color: rgba(142, 170, 210, 0.25);
-  border-bottom-color: rgba(157, 185, 222, 0.85);
+  border-color: rgba(242, 232, 218, 0.25);
+  border-bottom-color: rgba(242, 232, 218, 0.85);
   border-top-color: transparent;
   animation-duration: 5s;
   animation-direction: reverse;
@@ -167,7 +168,7 @@ h1::after {
 }
 @keyframes st-glow {
   50% {
-    filter: drop-shadow(0 0 22px rgba(142, 170, 210, 0.55));
+    filter: drop-shadow(0 0 22px rgba(242, 232, 218, 0.55));
   }
 }
 
@@ -208,13 +209,13 @@ h1::after {
 
 .st-route {
   fill: none;
-  stroke: #9db9de;
+  stroke: #FF7A55;
   stroke-width: 2;
   stroke-dasharray: 6 10;
   animation: st-dash 2.4s linear infinite;
 }
 .st-route-2 {
-  stroke: #d4af37;
+  stroke: #FF7A55;
   animation-duration: 3.2s;
 }
 @keyframes st-dash {
@@ -223,7 +224,7 @@ h1::after {
   }
 }
 .st-node {
-  fill: #d4af37;
+  fill: #FF7A55;
   opacity: 0;
   animation: st-node 0.5s ease forwards;
 }

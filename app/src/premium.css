@@ -1,19 +1,19 @@
 /* ---------- Premium app shell & dashboard ---------- */
 body {
   background:
-    radial-gradient(900px 480px at 85% -10%, rgba(95, 130, 181, 0.1), transparent 60%),
-    radial-gradient(700px 420px at 0% 100%, rgba(212, 175, 55, 0.07), transparent 60%),
-    #f3efe6;
+    radial-gradient(900px 480px at 85% -10%, rgba(242, 232, 218, 0.1), transparent 60%),
+    radial-gradient(700px 420px at 0% 100%, rgba(242, 232, 218, 0.07), transparent 60%),
+    #F2E8DA;
   background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
 }
 
 .st-sidebar {
-  background-color: #0a1a30;
+  background-color: #0b1226;
   background-image:
-    radial-gradient(18rem 14rem at 0% 0%, rgba(95, 130, 181, 0.22), transparent 70%),
-    linear-gradient(180deg, #12294a 0%, #0a1a30 55%, #050e1d 100%);
-  box-shadow: 8px 0 30px -12px rgba(5, 13, 28, 0.5);
+    radial-gradient(18rem 14rem at 0% 0%, rgba(242, 232, 218, 0.22), transparent 70%),
+    linear-gradient(180deg, #101c3a 0%, #0b1226 55%, #060a14 100%);
+  box-shadow: 8px 0 30px -12px rgba(3, 5, 10, 0.5);
 }
 
 .st-nav-link {
@@ -25,7 +25,7 @@ body {
   padding: 0.6rem 0.75rem;
   font-size: 0.875rem;
   font-weight: 500;
-  color: rgba(219, 230, 244, 0.72);
+  color: rgba(242, 232, 218, 0.72);
   transition: background 0.2s, color 0.2s, transform 0.2s;
 }
 .st-nav-link:hover {
@@ -34,9 +34,9 @@ body {
   transform: translateX(2px);
 }
 .st-nav-link.active {
-  background: linear-gradient(90deg, rgba(212, 175, 55, 0.18), rgba(255, 255, 255, 0.05));
+  background: linear-gradient(90deg, rgba(242, 232, 218, 0.18), rgba(255, 255, 255, 0.05));
   color: #fff;
-  box-shadow: inset 0 0 0 1px rgba(212, 175, 55, 0.25);
+  box-shadow: inset 0 0 0 1px rgba(242, 232, 218, 0.25);
 }
 .st-nav-link.active::before {
   content: '';
@@ -46,26 +46,26 @@ body {
   bottom: 22%;
   width: 4px;
   border-radius: 0 4px 4px 0;
-  background: linear-gradient(180deg, #ecd58a, #b8902c);
+  background: linear-gradient(180deg, #F2E8DA, #F4623A);
 }
 .st-nav-link.active .st-nav-icon {
-  color: #d4af37;
+  color: #FF7A55;
 }
 
 .st-card {
   background: #fff;
   border-radius: 1.1rem;
   box-shadow:
-    0 0 0 1px rgba(11, 31, 58, 0.06),
-    0 1px 2px rgba(11, 31, 58, 0.04),
-    0 8px 24px -12px rgba(11, 31, 58, 0.12);
+    0 0 0 1px rgba(5, 8, 15, 0.06),
+    0 1px 2px rgba(5, 8, 15, 0.04),
+    0 8px 24px -12px rgba(5, 8, 15, 0.12);
   transition: box-shadow 0.25s, transform 0.25s;
 }
 .st-card-hover:hover {
   transform: translateY(-3px);
   box-shadow:
-    0 0 0 1px rgba(31, 68, 120, 0.18),
-    0 16px 34px -14px rgba(11, 31, 58, 0.28);
+    0 0 0 1px rgba(242, 232, 218, 0.18),
+    0 16px 34px -14px rgba(5, 8, 15, 0.28);
 }
 
 .st-hero {
@@ -74,10 +74,10 @@ body {
   border-radius: 1.4rem;
   color: #fff;
   background:
-    radial-gradient(28rem 16rem at 100% 0%, rgba(212, 175, 55, 0.28), transparent 65%),
-    radial-gradient(30rem 18rem at 0% 100%, rgba(142, 170, 210, 0.3), transparent 65%),
-    linear-gradient(135deg, #0b2142 0%, #12305a 55%, #1a447c 100%);
-  box-shadow: 0 24px 44px -24px rgba(5, 13, 28, 0.7);
+    radial-gradient(28rem 16rem at 100% 0%, rgba(242, 232, 218, 0.28), transparent 65%),
+    radial-gradient(30rem 18rem at 0% 100%, rgba(242, 232, 218, 0.3), transparent 65%),
+    linear-gradient(135deg, #0b1226 0%, #16275a 55%, #1d3570 100%);
+  box-shadow: 0 24px 44px -24px rgba(3, 5, 10, 0.7);
 }
 .st-hero::before {
   content: '';
@@ -92,16 +92,16 @@ body {
 }
 
 .st-btn-gold {
-  background: linear-gradient(135deg, #ecd58a, #d4af37 55%, #b8902c);
-  color: #2f2000;
+  background: linear-gradient(135deg, #F2E8DA, #FF7A55 55%, #F4623A);
+  color: #0b1226;
   font-weight: 600;
-  box-shadow: 0 8px 18px -8px rgba(184, 144, 44, 0.7);
+  box-shadow: 0 8px 18px -8px rgba(244, 98, 58, 0.7);
   transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
 }
 .st-btn-gold:hover {
   transform: translateY(-1px);
   filter: brightness(1.05);
-  box-shadow: 0 12px 22px -8px rgba(184, 144, 44, 0.8);
+  box-shadow: 0 12px 22px -8px rgba(244, 98, 58, 0.8);
 }
 .st-btn-glass {
   background: rgba(255, 255, 255, 0.1);
@@ -174,7 +174,7 @@ body {
   height: 8px;
 }
 .st-scroll::-webkit-scrollbar-thumb {
-  background: rgba(11, 31, 58, 0.18);
+  background: rgba(5, 8, 15, 0.18);
   border-radius: 8px;
 }
 
@@ -190,23 +190,23 @@ body {
   transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.7, 0, 0.2, 1);
 }
 .sp-serif {
-  font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, 'Times New Roman', serif;
+  font-family: 'Bodoni Moda', 'Playfair Display', Georgia, 'Times New Roman', serif;
 }
 .sp-bg {
   background:
-    radial-gradient(50rem 32rem at 50% 42%, rgba(95, 130, 181, 0.28), transparent 62%),
-    linear-gradient(165deg, #050f20, #0d2347 55%, #14325e);
+    radial-gradient(50rem 32rem at 50% 42%, rgba(242, 232, 218, 0.28), transparent 62%),
+    linear-gradient(165deg, #060a14, #0b1226 55%, #16275a);
 }
 .sp-v1 .sp-bg {
   background:
-    radial-gradient(40rem 28rem at 50% 45%, rgba(212, 175, 55, 0.16), transparent 62%),
-    linear-gradient(180deg, #040b18, #0a1c38 60%, #0f2547);
+    radial-gradient(40rem 28rem at 50% 45%, rgba(242, 232, 218, 0.16), transparent 62%),
+    linear-gradient(180deg, #04060d, #0b1226 60%, #101c3a);
 }
 .sp-v2 .sp-bg {
-  background: radial-gradient(60rem 40rem at 50% 30%, rgba(31, 68, 120, 0.35), transparent 65%), linear-gradient(180deg, #06142a, #030a16);
+  background: radial-gradient(60rem 40rem at 50% 30%, rgba(242, 232, 218, 0.35), transparent 65%), linear-gradient(180deg, #060a14, #03050a);
 }
 .sp-v3 .sp-bg {
-  background: radial-gradient(45rem 30rem at 50% 50%, #102b52, #030a16 75%);
+  background: radial-gradient(45rem 30rem at 50% 50%, #101c3a, #03050a 75%);
 }
 .sp-vignette {
   background: radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, 0.55));
@@ -237,17 +237,17 @@ body {
   width: 50.5%;
   background:
     repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.035) 0 2px, transparent 2px 46px),
-    linear-gradient(165deg, #050f20, #14325e);
+    linear-gradient(165deg, #060a14, #16275a);
   transition: transform 0.9s cubic-bezier(0.77, 0, 0.18, 1);
 }
 .sp-curtain-l {
   left: 0;
-  border-right: 2px solid #d4af37;
+  border-right: 2px solid #FF7A55;
   box-shadow: 10px 0 40px rgba(0, 0, 0, 0.5);
 }
 .sp-curtain-r {
   right: 0;
-  border-left: 2px solid #d4af37;
+  border-left: 2px solid #FF7A55;
   box-shadow: -10px 0 40px rgba(0, 0, 0, 0.5);
 }
 .sp-v0.sp-out .sp-curtain-l {
@@ -317,7 +317,7 @@ body {
   bottom: -20%;
   width: 30%;
   left: -40%;
-  background: linear-gradient(100deg, transparent, rgba(246, 232, 177, 0.16), transparent);
+  background: linear-gradient(100deg, transparent, rgba(251, 246, 238, 0.16), transparent);
   transform: skewX(-18deg);
   animation: sp-beam 2.8s ease-in-out 0.6s 1 forwards;
 }
@@ -329,8 +329,8 @@ body {
 
 /* ---- Week 3 additions ---- */
 @keyframes st-pulse {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(184, 144, 44, 0.55); }
-  50% { box-shadow: 0 0 0 9px rgba(184, 144, 44, 0); }
+  0%, 100% { box-shadow: 0 0 0 0 rgba(244, 98, 58, 0.55); }
+  50% { box-shadow: 0 0 0 9px rgba(244, 98, 58, 0); }
 }
 .st-pulse { animation: st-pulse 2s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) {
@@ -344,34 +344,166 @@ body {
   .st-rise { opacity: 1 !important; transform: none !important; animation: none !important; }
 }
 
-/* ---- Dark theme: remaps the light utility colours used across the app ---- */
-html.dark body { background: #07111f; color: #e6ecf5; }
-html.dark .bg-white, html.dark .st-card, html.dark dialog { background-color: #0f1f38 !important; color: #e6ecf5; }
-html.dark .bg-white\/75 { background-color: rgba(7, 17, 31, 0.8) !important; }
-html.dark .st-card { box-shadow: 0 0 0 1px rgba(150, 175, 215, 0.1), 0 10px 30px -14px rgba(0, 0, 0, 0.6); }
-html.dark .bg-slate-50, html.dark .bg-slate-50\/80 { background-color: #16294a !important; }
-html.dark .bg-slate-100 { background-color: #1c3358 !important; }
-html.dark .bg-slate-900\/5 { background-color: rgba(255, 255, 255, 0.07) !important; }
-html.dark .text-slate-900, html.dark .text-slate-800 { color: #f2f6fb !important; }
-html.dark .text-slate-700 { color: #cfdaeb !important; }
-html.dark .text-slate-600 { color: #a6b7d0 !important; }
-html.dark .text-slate-500, html.dark .text-slate-400 { color: #8499b8 !important; }
-html.dark .text-teal-800, html.dark .text-teal-900 { color: #9db9de !important; }
-html.dark .border-slate-300, html.dark .border-slate-100, html.dark .border-slate-900\/5 { border-color: #2b4268 !important; }
-html.dark .divide-slate-100 > * + *, html.dark .divide-slate-200 > * + * { border-color: #243a60 !important; }
-html.dark .ring-slate-200 { --tw-ring-color: #2b4268 !important; }
-html.dark input, html.dark select, html.dark textarea { background-color: #0a1b21 !important; color: #e6ecf5; }
-html.dark .hover\:bg-slate-50:hover, html.dark .hover\:bg-teal-50:hover, html.dark .hover\:bg-slate-200:hover { background-color: #1c3358 !important; }
-html.dark .bg-teal-50, html.dark .bg-teal-50\/40, html.dark .hover\:bg-teal-50\/40:hover { background-color: #16315a !important; }
-html.dark [class*="bg-rose-50"], html.dark [class*="bg-red-50"] { background-color: rgba(244, 63, 94, 0.15) !important; }
-html.dark [class*="bg-amber-50"] { background-color: rgba(184, 144, 44, 0.15) !important; }
-html.dark [class*="bg-emerald-50"], html.dark [class*="bg-green-50"] { background-color: rgba(16, 185, 129, 0.15) !important; }
-html.dark [class*="bg-sky-50"], html.dark [class*="bg-cyan-50"] { background-color: rgba(14, 165, 233, 0.15) !important; }
-html.dark [class*="bg-orange-50"] { background-color: rgba(249, 115, 22, 0.15) !important; }
-html.dark [class*="text-rose-7"], html.dark [class*="text-rose-8"], html.dark [class*="text-red-7"], html.dark [class*="text-red-8"] { color: #fda4af !important; }
-html.dark [class*="text-amber-8"], html.dark [class*="text-amber-9"] { color: #fcd34d !important; }
-html.dark [class*="text-emerald-7"], html.dark [class*="text-emerald-8"], html.dark [class*="text-green-8"] { color: #6ee7b7 !important; }
-html.dark [class*="text-sky-8"], html.dark [class*="text-cyan-8"], html.dark [class*="text-orange-8"] { color: #7dd3fc !important; }
-html.dark .st-th, html.dark thead { background-color: #16294a !important; }
-html.dark .bg-amber-100 { background-color: #4a3410 !important; }
-html.dark .text-slate-100 { color: #e6ecf5; }
+/* ================= Dark editorial theme =================
+   Near-black navy page with soft blue glows, glass cards, cream serif headings and a single coral accent.
+   The app's utility classes (bg-white, text-slate-*, bg-teal-*) are remapped below, so no page needed rewriting. */
+:root { --ink: #05080f; --cream: #F3EADA; --coral: #F4623A; --glass-line: rgba(255, 255, 255, 0.1); }  /* shared colours: page ink, cream text, coral accent, glass border */
+
+h1, h2, h3, .st-serif { font-family: 'Bodoni Moda', Georgia, serif; font-weight: 500; letter-spacing: -0.01em; }  /* all headings use the Bodoni serif, medium weight, slightly tight letters */
+h1 { font-weight: 500; font-size: 2.6rem; }  /* page titles are larger */
+h1::after { background: var(--coral) !important; width: 2.4rem; height: 2px; }  /* the short line under each title is a thin coral rule */
+.st-th, .st-eyebrow { letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.68rem; font-weight: 500; }  /* table headers and small labels: spaced uppercase caps */
+:focus-visible { outline-color: var(--coral); }  /* keyboard focus ring is coral */
+
+/* every primary button in the app uses a bg-teal-* class: make them coral pills with dark text (6:1 contrast) */
+.bg-teal-600, .bg-teal-700, .bg-teal-800, .st-btn-gold {
+  background: var(--coral) !important;
+  background-image: none !important;
+  color: #0b0f1a !important;
+  border-radius: 9999px !important;
+  font-weight: 600;
+  box-shadow: 0 8px 24px -10px rgba(244, 98, 58, 0.7);
+}  /* coral pill buttons: coral fill, dark text, fully rounded, soft coral glow */
+.bg-teal-600:hover, .bg-teal-700:hover, .bg-teal-800:hover, .st-btn-gold:hover { filter: brightness(1.08); }  /* hovering brightens the button */
+.bg-teal-600 *, .bg-teal-700 *, .bg-teal-800 * { color: inherit; }  /* children (icons, text) inherit the dark text colour */
+.st-btn-glass { border-radius: 9999px; }  /* glass buttons are also pill-shaped */
+
+html.dark body {
+  color: var(--cream);
+  background:
+    radial-gradient(70rem 34rem at 50% 108%, rgba(30, 72, 165, 0.55), transparent 65%),
+    radial-gradient(60rem 30rem at 50% -12%, rgba(22, 52, 125, 0.4), transparent 62%),
+    var(--ink);
+  background-attachment: fixed;
+}  /* dark page: cream text over near-black with two blue glows that stay fixed while scrolling */
+html.dark .st-sidebar { background: rgba(6, 10, 22, 0.92); background-image: radial-gradient(16rem 14rem at 0% 0%, rgba(40, 90, 190, 0.25), transparent 70%); border-right: 1px solid var(--glass-line); box-shadow: none; }  /* sidebar: translucent dark panel with a blue corner glow and a hairline right border */
+
+/* glass cards: translucent gradient, hairline border (inset shadow) and backdrop blur */
+html.dark .bg-white, html.dark .st-card, html.dark dialog {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.06), rgba(20, 42, 95, 0.3)) !important;
+  color: var(--cream);
+  backdrop-filter: blur(14px);
+}  /* cards, panels and dialogs become glass: translucent gradient with a blur behind */
+html.dark .st-card, html.dark dialog { border-radius: 1.5rem; box-shadow: inset 0 0 0 1px var(--glass-line), 0 24px 50px -28px rgba(0, 0, 0, 0.8); }  /* glass cards get large rounded corners and an inner hairline border plus a deep shadow */
+html.dark .st-card-hover:hover { box-shadow: inset 0 0 0 1px rgba(244, 98, 58, 0.45), 0 24px 50px -24px rgba(0, 0, 0, 0.8); }  /* hovering a card outlines it in coral and lifts the shadow */
+html.dark .st-hero { background: radial-gradient(30rem 18rem at 100% 0%, rgba(40, 90, 190, 0.5), transparent 65%), linear-gradient(135deg, rgba(14, 28, 66, 0.9), rgba(6, 10, 22, 0.95)); box-shadow: inset 0 0 0 1px var(--glass-line); border-radius: 1.75rem; }  /* dashboard hero banner: navy gradient with a blue glow and hairline border */
+
+/* floating pill header (sticky bar rounded into a capsule with a light border) */
+header.sticky { margin: 0.75rem 1rem 0; border-radius: 9999px; border: 1px solid var(--glass-line) !important; }  /* header bar becomes a floating capsule with margin and a light border */
+html.dark header.sticky { background: linear-gradient(90deg, rgba(255, 255, 255, 0.06), rgba(20, 42, 95, 0.35)) !important; }  /* in dark mode the capsule is a translucent glass gradient */
+
+html.dark .bg-white\/75 { background-color: rgba(8, 14, 30, 0.6) !important; }  /* translucent header colour used by the layout, darkened for dark mode */
+html.dark .bg-slate-50, html.dark .bg-slate-50\/80 { background-color: rgba(255, 255, 255, 0.04) !important; }  /* light grey panels become faint white washes */
+html.dark .bg-slate-100 { background-color: rgba(255, 255, 255, 0.08) !important; }  /* slightly stronger wash for grey chips and tracks */
+html.dark .bg-slate-900\/5 { background-color: rgba(255, 255, 255, 0.07) !important; }  /* very faint wash used for subtle fills */
+html.dark .text-slate-900, html.dark .text-slate-800 { color: var(--cream) !important; }  /* main text colour: cream */
+html.dark .text-slate-700 { color: #d9dde6 !important; }  /* secondary text: soft grey-white */
+html.dark .text-slate-600 { color: #b6bdcc !important; }  /* tertiary text: muted grey-blue */
+html.dark .text-slate-500, html.dark .text-slate-400 { color: #9aa3b8 !important; }  /* quietest text: dimmer grey-blue */
+html.dark .text-teal-700, html.dark .text-teal-800, html.dark .text-teal-900 { color: #FF8A66 !important; }  /* coloured link/accent text becomes a light coral so it reads on dark */
+html.dark .border-slate-300, html.dark .border-slate-100, html.dark .border-slate-900\/5, html.dark .border-slate-200 { border-color: rgba(255, 255, 255, 0.12) !important; }  /* borders become thin translucent white lines */
+html.dark .divide-slate-100 > * + *, html.dark .divide-slate-200 > * + * { border-color: rgba(255, 255, 255, 0.08) !important; }  /* dividers between list rows become fainter lines */
+html.dark .ring-slate-200 { --tw-ring-color: rgba(255, 255, 255, 0.12) !important; }  /* ring outlines (Tailwind rings) become translucent white */
+html.dark input, html.dark select, html.dark textarea { background-color: rgba(255, 255, 255, 0.05) !important; color: var(--cream); border-color: rgba(255, 255, 255, 0.14); }  /* form fields: translucent dark fill with cream text and a light border */
+html.dark .hover\:bg-slate-50:hover, html.dark .hover\:bg-teal-50:hover, html.dark .hover\:bg-slate-200:hover { background-color: rgba(255, 255, 255, 0.08) !important; }  /* hover backgrounds on rows and menu items: a faint white wash */
+html.dark .bg-teal-50, html.dark .bg-teal-50\/40, html.dark .hover\:bg-teal-50\/40:hover { background-color: rgba(244, 98, 58, 0.12) !important; }  /* selected / tinted rows get a soft coral tint */
+html.dark [class*="bg-rose-50"], html.dark [class*="bg-red-50"] { background-color: rgba(244, 63, 94, 0.15) !important; }  /* error and rejection backgrounds: translucent red */
+html.dark [class*="bg-amber-50"] { background-color: rgba(245, 158, 11, 0.15) !important; }  /* warning backgrounds: translucent amber */
+html.dark [class*="bg-emerald-50"], html.dark [class*="bg-green-50"] { background-color: rgba(16, 185, 129, 0.15) !important; }  /* success backgrounds: translucent green */
+html.dark [class*="bg-sky-50"], html.dark [class*="bg-cyan-50"] { background-color: rgba(14, 165, 233, 0.15) !important; }  /* info backgrounds: translucent blue */
+html.dark [class*="bg-orange-50"] { background-color: rgba(249, 115, 22, 0.15) !important; }  /* attention backgrounds: translucent orange */
+html.dark [class*="text-rose-7"], html.dark [class*="text-rose-8"], html.dark [class*="text-red-7"], html.dark [class*="text-red-8"] { color: #fda4af !important; }  /* red status text lightened for readability on dark */
+html.dark [class*="text-amber-8"], html.dark [class*="text-amber-9"] { color: #fcd34d !important; }  /* amber status text lightened for readability on dark */
+html.dark [class*="text-emerald-7"], html.dark [class*="text-emerald-8"], html.dark [class*="text-green-8"] { color: #6ee7b7 !important; }  /* green status text lightened for readability on dark */
+html.dark [class*="text-sky-8"], html.dark [class*="text-cyan-8"], html.dark [class*="text-orange-8"] { color: #7dd3fc !important; }  /* blue status text lightened for readability on dark */
+html.dark .st-th, html.dark thead { background-color: rgba(255, 255, 255, 0.04) !important; }  /* table header rows: faint wash */
+html.dark .bg-amber-100 { background-color: #4a3410 !important; }  /* legacy amber chip background kept as a dark amber */
+html.dark .text-slate-100 { color: var(--cream); }  /* near-white text inside the sidebar uses cream */
+html.dark .st-scroll::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.18); }  /* scrollbar thumb is a translucent white */
+
+/* light mode (toggle in the header): cream page with navy ink; the coral accents carry over */
+html:not(.dark) body { background: radial-gradient(60rem 30rem at 50% -10%, rgba(30, 72, 165, 0.1), transparent 62%), #F3EADA; color: #0b1226; }  /* light mode: cream page with a soft blue glow and navy text */
+
+/* ================= Motion =================
+   Scroll reveals, drifting glow, progress line and hover lifts. All of it is switched off under prefers-reduced-motion and in print. */
+/* scroll reveals: .rv is added by useScrollMotion() (lib/motion.ts); .rv-in is added when the element enters the viewport */
+.rv { opacity: 0; transform: translateY(26px); filter: blur(6px); transition: opacity 0.8s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1), filter 0.8s ease; }  /* hidden state for scroll reveals: transparent, shifted down 26px and blurred; animates back smoothly */
+.rv.rv-in { opacity: 1; transform: none; filter: none; }  /* revealed state: fully visible, in place and sharp */
+
+/* page titles: cream fading to a dimmer tail, like the site's two-tone headlines */
+html.dark h1:not(.st-hero h1) { background: linear-gradient(100deg, #F3EADA 52%, rgba(243, 234, 218, 0.45)); -webkit-background-clip: text; background-clip: text; color: transparent; }  /* page titles fade from cream to a dimmer tail (gradient clipped to the text) */
+h1 em, h2 em, .st-serif em { font-style: italic; color: var(--coral); -webkit-text-fill-color: var(--coral); }  /* italic emphasis inside a heading is coral */
+.st-hero h1 { animation: st-title-in 1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }  /* hero title eases in on load */
+@keyframes st-title-in { from { opacity: 0; transform: translateY(18px); filter: blur(8px); } }  /* keyframes for the hero title: starts transparent, lower and blurred */
+
+/* ambient navy glow that drifts slowly behind everything */
+html.dark body::before, html.dark body::after { content: ''; position: fixed; z-index: -1; pointer-events: none; border-radius: 50%; filter: blur(70px); }  /* two soft blurred blobs fixed behind the page (decorative, ignore the mouse) */
+html.dark body::before { width: 46rem; height: 28rem; left: -10rem; bottom: -12rem; background: rgba(30, 72, 165, 0.35); animation: st-drift 22s ease-in-out infinite alternate; }  /* bottom-left blue blob drifts slowly */
+html.dark body::after { width: 40rem; height: 24rem; right: -8rem; top: -10rem; background: rgba(22, 60, 150, 0.3); animation: st-drift 28s ease-in-out infinite alternate-reverse; }  /* top-right blue blob drifts the opposite way */
+@keyframes st-drift { to { transform: translate3d(8rem, -5rem, 0) scale(1.15); } }  /* keyframes for the drift: move right/up and grow a little */
+
+/* scroll progress line + header that firms up after scrolling */
+body > #root::before { content: ''; position: fixed; z-index: 60; top: 0; left: 0; right: 0; height: 2px; transform-origin: left; transform: scaleX(var(--sp, 0)); background: linear-gradient(90deg, rgba(244, 98, 58, 0.2), var(--coral)); pointer-events: none; }  /* scroll progress line: a 2px coral bar fixed to the top, stretched by --sp (0 to 1) */
+header.sticky { transition: background 0.4s, box-shadow 0.4s, margin 0.4s, backdrop-filter 0.4s; }  /* the header animates smoothly between its normal and scrolled looks */
+html[data-scrolled] header.sticky { margin-top: 0.4rem; box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.7); backdrop-filter: blur(22px) saturate(1.3); }  /* once scrolled, the header moves up slightly, gains a shadow and a stronger blur */
+
+/* sidebar logo floats; active nav pulses softly */
+.st-sidebar svg:first-of-type { animation: st-float 5s ease-in-out infinite; }  /* the sidebar logo floats gently up and down */
+@keyframes st-float { 50% { transform: translateY(-3px); } }  /* keyframes for the float: rises 3px at the midpoint */
+.st-nav-link.active .st-nav-icon { filter: drop-shadow(0 0 6px rgba(244, 98, 58, 0.7)); }  /* active sidebar icon glows coral */
+
+/* giant outlined wordmark footer */
+.st-wordmark { font-family: 'Bodoni Moda', Georgia, serif; font-weight: 400; text-align: center; line-height: 0.9; font-size: clamp(4rem, 17vw, 15rem); margin: 3rem 0 0.5rem; user-select: none; color: transparent; -webkit-text-stroke: 1px rgba(150, 185, 255, 0.35); background: linear-gradient(180deg, rgba(40, 90, 190, 0.5), transparent 75%); -webkit-background-clip: text; background-clip: text; -webkit-mask-image: linear-gradient(180deg, #000 40%, transparent); mask-image: linear-gradient(180deg, #000 40%, transparent); }  /* giant outlined wordmark in the footer: transparent fill, thin stroke, fading gradient and a bottom fade mask */
+html:not(.dark) .st-wordmark { -webkit-text-stroke-color: rgba(11, 18, 38, 0.25); }  /* in light mode the outline is dark instead of light */
+
+/* lively hovers */
+.st-card-hover { transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.35s; }  /* cards lift smoothly on hover */
+button, a { transition-property: color, background-color, border-color, box-shadow, transform, filter, opacity; transition-duration: 0.25s; }  /* links and buttons animate colour, shadow and movement changes */
+.bg-teal-600:hover, .bg-teal-700:hover, .bg-teal-800:hover, .st-btn-gold:hover { transform: translateY(-1px); box-shadow: 0 14px 30px -10px rgba(244, 98, 58, 0.85); }  /* coral buttons rise 1px with a bigger glow on hover */
+tbody tr { transition: background-color 0.25s; }  /* table rows fade their background on hover */
+html.dark tbody tr:hover { background-color: rgba(255, 255, 255, 0.05); }  /* dark mode row hover: faint white wash */
+
+@media (prefers-reduced-motion: reduce) {
+  .rv { opacity: 1; transform: none; filter: none; transition: none; }
+  html.dark body::before, html.dark body::after, .st-sidebar svg:first-of-type, .st-hero h1 { animation: none; }
+}  /* reduced motion: show everything immediately and stop the ambient animations */
+@media print { .rv { opacity: 1 !important; transform: none !important; filter: none !important; } .st-wordmark, body > #root::before { display: none; } }  /* print: always show content and hide decorative elements */
+
+/* ================= Intro (SplashScreen.tsx) =================
+   Floating logo with a tilted orbit ring, serif wordmark rising letter by letter, outlined counter and coral progress line. */
+.lx { background: #05080f; transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.7, 0, 0.2, 1), filter 0.9s ease; }  /* intro layer: near-black background; its fade/blur/lift exit is animated */
+.lx-out { opacity: 0; transform: translateY(-3%) scale(1.03); filter: blur(10px); pointer-events: none; }  /* exit state: transparent, lifted slightly, enlarged and blurred */
+.lx-glow { position: absolute; border-radius: 50%; filter: blur(80px); pointer-events: none; opacity: 0; animation: lx-glow 2s ease forwards, st-drift 14s ease-in-out infinite alternate; }  /* base style for the intro's blue glows: big blurred circles that fade in and drift */
+.lx-glow-a { width: 60rem; height: 30rem; left: 50%; bottom: -16rem; margin-left: -30rem; background: rgba(30, 72, 165, 0.6); }  /* bottom glow: wide, centred below the screen */
+.lx-glow-b { width: 40rem; height: 22rem; left: 50%; top: -12rem; margin-left: -20rem; background: rgba(22, 56, 140, 0.4); animation-delay: 0.4s, 0s; }  /* top glow: smaller, centred above the screen */
+@keyframes lx-glow { to { opacity: 1; } }  /* keyframes: fade to full opacity */
+.lx-stage { position: relative; width: 11rem; height: 11rem; display: grid; place-items: center; }  /* holds the logo, ring and shadow in an 11rem square */
+.lx-mark { position: relative; z-index: 2; opacity: 0; animation: lx-pop 1.1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.1s forwards, lx-bob 3.4s ease-in-out 1.3s infinite; filter: drop-shadow(0 16px 30px rgba(40, 90, 190, 0.45)); }  /* logo: pops in once, then bobs up and down, with a soft blue glow shadow */
+@keyframes lx-pop { from { opacity: 0; transform: scale(0.7) translateY(14px); } to { opacity: 1; transform: none; } }  /* keyframes for the pop: from small, low and transparent to normal */
+@keyframes lx-bob { 50% { transform: translateY(-10px); } }  /* keyframes for the bob: rises 10px at the midpoint */
+/* tilted orbit ring; only its lower half is visible (mask) so the dot appears to pass behind the logo */
+.lx-ring { position: absolute; left: -10%; right: -10%; top: 30%; height: 40%; border-radius: 50%; border: 1px solid rgba(150, 185, 255, 0.25); transform: rotate(-12deg); z-index: 3; opacity: 0; animation: lx-glow 1.4s 0.9s forwards; -webkit-mask-image: linear-gradient(180deg, transparent 0 45%, #000 46%); mask-image: linear-gradient(180deg, transparent 0 45%, #000 46%); }  /* tilted orbit ring around the logo; the mask shows only its lower half so the dot looks like it passes behind */
+.lx-ring::after { content: ''; position: absolute; width: 6px; height: 6px; margin: -3px; border-radius: 50%; background: var(--coral); box-shadow: 0 0 12px 3px rgba(244, 98, 58, 0.85); animation: lx-travel 3.6s linear infinite; }  /* the small coral dot that travels around the ring */
+@keyframes lx-travel { 0%, 100% { left: 100%; top: 50%; } 12.5% { left: 85%; top: 85%; } 25% { left: 50%; top: 100%; } 37.5% { left: 15%; top: 85%; } 50% { left: 0%; top: 50%; } 62.5% { left: 15%; top: 15%; } 75% { left: 50%; top: 0%; } 87.5% { left: 85%; top: 15%; } }  /* keyframes: positions of the dot around the ellipse (8 steps) */
+.lx-shadow { position: absolute; z-index: 1; bottom: -0.4rem; left: 50%; width: 6.5rem; height: 0.9rem; margin-left: -3.25rem; border-radius: 50%; background: radial-gradient(ellipse, rgba(0, 0, 0, 0.7), transparent 70%); opacity: 0; animation: lx-glow 1s 0.8s forwards, lx-shade 3.4s ease-in-out 1.3s infinite; }  /* soft shadow on the ground beneath the logo that breathes with the bob */
+@keyframes lx-shade { 50% { transform: scale(0.8); opacity: 0.6; } }  /* keyframes: shadow shrinks and fades as the logo rises */
+.lx-sub { opacity: 0; animation: lx-up 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) forwards; font-size: 0.72rem; letter-spacing: 0.4em; text-transform: uppercase; color: var(--coral); font-weight: 500; }  /* tagline under the wordmark: small spaced coral capitals that fade up */
+.lx-word { display: flex; font-family: 'Bodoni Moda', Georgia, serif; font-weight: 500; font-size: clamp(2.8rem, 8vw, 5.2rem); line-height: 1.05; letter-spacing: -0.01em; color: #F3EADA; }  /* wordmark: large Bodoni serif, letters laid out in a row */
+.lx-word::after { display: none; }  /* remove the coral rule that other h1 titles get */
+.lx-letter { display: inline-block; opacity: 0; transform: translateY(40px); filter: blur(10px); animation: lx-letter 1s cubic-bezier(0.2, 0.7, 0.2, 1) forwards; }  /* each letter starts hidden, low and blurred, then rises in (delays set in the component) */
+.lx-letter-em { font-style: italic; color: var(--coral); }  /* letters of 'Trust' are coral italic */
+@keyframes lx-letter { to { opacity: 1; transform: none; filter: none; } }  /* keyframes: letters settle to visible, in place, sharp */
+@keyframes lx-up { from { opacity: 0; transform: translateY(14px); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }  /* keyframes: generic fade-up used by tagline and counter block */
+/* outlined chapter numerals + progress line + mono counter */
+.lx-chapter { width: min(24rem, 78vw); margin-top: 2.2rem; opacity: 0; animation: lx-up 0.9s 1.4s forwards; text-align: left; }  /* counter block: fixed width, fades up after the wordmark */
+.lx-num { font-family: 'Bodoni Moda', Georgia, serif; font-size: clamp(4.5rem, 12vw, 7.5rem); line-height: 0.95; color: transparent; -webkit-text-stroke: 1px rgba(243, 234, 218, 0.55); font-variant-numeric: tabular-nums; }  /* big outlined number: transparent fill, thin cream stroke, same-width digits */
+.lx-meta { display: flex; justify-content: space-between; margin-top: 0.6rem; font-family: ui-monospace, 'JetBrains Mono', Consolas, monospace; font-size: 0.7rem; letter-spacing: 0.12em; color: #8d97ad; }  /* small monospace row: LOADING on the left, count on the right */
+.lx-loader { height: 2px; margin-top: 0.7rem; background: rgba(255, 255, 255, 0.12); border-radius: 99px; overflow: hidden; }  /* thin grey track for the progress line */
+.lx-loader-fill { height: 100%; transform-origin: left; background: var(--coral); transition: transform 0.12s linear; }  /* coral fill that grows from the left (scaleX is set from the component) */
+.lx-skip { color: rgba(243, 234, 218, 0.55); transition: color 0.2s; }  /* Skip button: muted cream */
+.lx-skip:hover { color: var(--coral); }  /* Skip turns coral on hover */
+@media (prefers-reduced-motion: reduce) { .lx-letter, .lx-sub, .lx-mark, .lx-chapter, .lx-shadow, .lx-ring { animation-duration: 0.01s; animation-delay: 0s !important; } .lx-glow, .lx-ring::after { animation: none; opacity: 1; } }  /* reduced motion: intro animations finish instantly and decorative loops stop */
+/* eye blink keyframes (kept for animated logo variants that include .st-blink) */
+.st-blink { transform-box: fill-box; transform-origin: center; animation: st-blink 4.5s infinite 2s; }  /* eye-blink helper class for animated logo variants */
+@keyframes st-blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(0.1); } }  /* keyframes for the blink: eyes squash to 10% height briefly */
+html .lx h1.lx-word { background: none !important; -webkit-background-clip: border-box !important; background-clip: border-box !important; color: #F3EADA !important; -webkit-text-fill-color: #F3EADA; } html .lx .lx-letter-em { color: var(--coral) !important; -webkit-text-fill-color: var(--coral); }  /* intro heading override: cancel the global title gradient so letters keep their own colours */

@@ -1,6 +1,7 @@
 node_modules
 dist
 *.pdf
+*.mp4
 .env
 coverage
 docs/daily-updates.md

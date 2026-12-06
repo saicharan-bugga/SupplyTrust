@@ -5,7 +5,7 @@ import type { AppData, PurchaseOrder, User } from '../types'
 
 const DATA_KEY = 'supplytrust.data.v2'
 const USER_KEY = 'supplytrust.user.v1'
-const THEME_KEY = 'supplytrust.theme.v1'
+const THEME_KEY = 'supplytrust.theme.v2'
 
 export interface Toast {
   id: number
@@ -44,7 +44,9 @@ function load<T>(key: string, fallback: T): T {
 export function AppProvider({ children }: { children: ReactNode }) {
   const [data, setDataState] = useState<AppData>(() => ({ ...sampleData, ...load<Partial<AppData>>(DATA_KEY, sampleData) }))
   const [userId, setUserId] = useState<string>(() => load(USER_KEY, 'u1'))
-  const [theme, setTheme] = useState<'light' | 'dark'>(() => (window.location.search.includes('theme=dark') || load<string>(THEME_KEY, '') === 'dark' ? 'dark' : 'light'))
+  // Dark is the default look. A saved 'light' choice (or ?theme=light) switches to the light variant.
+  // The key is versioned (.v2) so visitors who saved a choice before the redesign start on the new dark default.
+  const [theme, setTheme] = useState<'light' | 'dark'>(() => (window.location.search.includes('theme=light') || load<string>(THEME_KEY, '') === 'light' ? 'light' : 'dark'))
   const toggleTheme = useCallback(() => setTheme((t) => (t === 'dark' ? 'light' : 'dark')), [])
   useEffect(() => {
     document.documentElement.classList.toggle('dark', theme === 'dark')

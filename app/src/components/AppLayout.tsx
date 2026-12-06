@@ -25,6 +25,7 @@ import { useApp } from '../state/AppContext'
 import { ROLE_LABELS } from '../types'
 import { CommandPalette } from './CommandPalette'
 import { LogoMark, LogoWordmark } from './Logo'
+import { useScrollMotion } from '../lib/motion'
 import { ToastRegion } from './NotificationToast'
 
 const ICONS: Record<string, LucideIcon> = {
@@ -58,6 +59,7 @@ export function AppLayout() {
   const pending = useMemo(() => visibleOrders.filter((o) => o.status === 'Pending Approval'), [visibleOrders])
   const badges: Record<string, number> = { '/orders': delayed.length, '/approvals': pending.length }
   const alertCount = delayed.length + pending.length
+  useScrollMotion() // scroll reveals, progress line and header state (see lib/motion.ts)
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -99,7 +101,7 @@ export function AppLayout() {
       {/* Spacer keeps the icon rail's width in the layout; the real sidebar is fixed on top. */}
       <div className={`w-[72px] shrink-0 transition-[width] duration-300 ${open ? 'lg:w-64' : ''}`} aria-hidden />
       <aside
-        className={`st-sidebar fixed inset-y-0 left-0 z-40 flex flex-col overflow-hidden bg-[#0a1a30] text-slate-100 transition-[width] duration-300 ${
+        className={`st-sidebar fixed inset-y-0 left-0 z-40 flex flex-col overflow-hidden bg-[#0b1226] text-slate-100 transition-[width] duration-300 ${
           open ? 'w-64' : 'w-[72px]'
         }`}
       >
@@ -148,11 +150,11 @@ export function AppLayout() {
                   >
                     <span className="relative flex shrink-0">
                       <Icon size={20} aria-hidden className="st-nav-icon" />
-                      {!open && count > 0 && <span className="absolute -right-1 -top-1 h-2.5 w-2.5 rounded-full bg-amber-400 ring-2 ring-[#0a1a30]" aria-hidden />}
+                      {!open && count > 0 && <span className="absolute -right-1 -top-1 h-2.5 w-2.5 rounded-full bg-orange-500 ring-2 ring-[#0b1226]" aria-hidden />}
                     </span>
                     <span className={open ? 'flex-1 whitespace-nowrap' : 'sr-only'}>{n.label}</span>
                     {open && count > 0 && (
-                      <span className="rounded-full bg-amber-400/90 px-1.5 text-[0.65rem] font-bold text-amber-950" aria-hidden>
+                      <span className="rounded-full bg-orange-500 px-1.5 text-[0.65rem] font-bold text-[#0b0f1a]" aria-hidden>
                         {count}
                       </span>
                     )}
@@ -169,11 +171,11 @@ export function AppLayout() {
           title={open ? undefined : `${currentUser.name} - ${ROLE_LABELS[currentUser.role]}`}
           onClick={() => window.matchMedia('(max-width: 1023px)').matches && setOpen(false)}
           className={({ isActive }) =>
-            `m-3 block rounded-2xl ring-1 transition hover:bg-white/10 ${isActive ? 'bg-white/10 ring-amber-300/50' : 'bg-white/5 ring-white/10'} ${open ? 'p-3' : 'flex justify-center p-2'}`
+            `m-3 block rounded-2xl ring-1 transition hover:bg-white/10 ${isActive ? 'bg-white/10 ring-orange-400/50' : 'bg-white/5 ring-white/10'} ${open ? 'p-3' : 'flex justify-center p-2'}`
           }
         >
           <div className="flex items-center gap-3">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-amber-200 to-amber-500 text-sm font-bold text-amber-950">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-orange-300 to-orange-600 text-sm font-bold text-[#0b0f1a]">
               {initials(currentUser.name)}
             </span>
             {open && (
@@ -292,6 +294,8 @@ export function AppLayout() {
         <main id="main" className="mx-auto w-full max-w-7xl flex-1 p-4 sm:p-6 lg:p-8">
           <Outlet />
         </main>
+        {/* Decorative oversized outlined wordmark; hidden from screen readers and revealed on scroll */}
+        <div className="st-wordmark" aria-hidden data-reveal>SupplyTrust</div>
         <footer className="px-6 pb-6 text-center text-xs text-slate-600">SupplyTrust · Order. Inspect. Approve.</footer>
       </div>
       <CommandPalette open={palette} onClose={() => setPalette(false)} />

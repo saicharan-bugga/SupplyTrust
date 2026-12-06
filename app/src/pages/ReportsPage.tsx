@@ -7,7 +7,7 @@ import { can } from '../lib/permissions'
 import { defectBreakdown, vendorPerformance } from '../lib/workflow'
 import { useApp } from '../state/AppContext'
 
-const TEAL = '#1f4478'
+const TEAL = '#F4623A' // chart bar colour: the coral accent, readable on both the dark and light page
 const AMBER = '#f59e0b'
 
 export function ReportsPage() {

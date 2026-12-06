@@ -21,12 +21,12 @@ No login needed: pick a role from the top bar (Procurement Officer, Manager, Ven
 
 <br/>
 
-![React](https://img.shields.io/badge/React-19-0f766e?style=for-the-badge&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-7-0f766e?style=for-the-badge&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-8-0f766e?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-0f766e?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vitest](https://img.shields.io/badge/Tested_with-Vitest-0f766e?style=for-the-badge&logo=vitest&logoColor=white)
-![Status](https://img.shields.io/badge/Week_1-Complete-f59e0b?style=for-the-badge)
+![React](https://img.shields.io/badge/React-19-0b1226?style=for-the-badge&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-7-0b1226?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-8-0b1226?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-0b1226?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vitest](https://img.shields.io/badge/Tested_with-Vitest-0b1226?style=for-the-badge&logo=vitest&logoColor=white)
+![Status](https://img.shields.io/badge/Status-All_4_weeks_complete-F4623A?style=for-the-badge)
 
 `PST_PD_007` &nbsp;|&nbsp; Batch 2026 &nbsp;|&nbsp; Level 3 (Stretch) &nbsp;|&nbsp; 4-week OJT project
 
@@ -41,10 +41,11 @@ No login needed: pick a role from the top bar (Procurement Officer, Manager, Ven
 | | |
 |---|---|
 | **Executive dashboard** | Welcome banner, KPI cards, order pipeline, quality ring, spend by vendor, upcoming deliveries, delayed and pending lists and a live activity timeline |
-| **Cinematic, classic intro** | Four hand-built navy-and-gold intro sequences (curtains, seal, counter, spotlight); a different one every visit |
+| **Editorial dark design** | Near-black navy with soft blue glows, glass cards, a floating pill header, Bodoni Moda serif headings, Outfit body text and one coral accent; a cream light theme is one click away |
+| **Animated intro and motion** | A designed intro (floating logo, orbit ring, letter-by-letter wordmark, outlined counter) followed by scroll reveals, counting KPI numbers, a scroll progress line and a drifting background glow, all switched off for reduced-motion users |
 | **Collapsible icon rail** | A slim icon-only sidebar that expands to full labels with one tap, with live alert badges |
 | **Role-aware by design** | Five personas, each with their own navigation and permissions; vendors only ever see their own orders |
-| **Built to be trusted** | 88 automated tests, accessible status badges, keyboard shortcuts, reduced-motion support, responsive from phone to widescreen |
+| **Built to be trusted** | 101 automated app tests and 9 API tests, accessible status badges, keyboard shortcuts, reduced-motion support, responsive from phone to widescreen |
 
 ## Overview
 
@@ -70,13 +71,9 @@ Procurement officers often manage purchase orders, vendor communication, deliver
 
 <div align="center">
 
-**Four classic intros, chosen at random on every visit**
+**The intro (about 4 seconds, skippable)**
 
-| Curtains | Gold seal |
-|---|---|
-| <img src="docs/screenshots/intro-1.png" alt="Curtains intro" /> | <img src="docs/screenshots/intro-2.png" alt="Gold seal intro" /> |
-| **Counter** | **Spotlight** |
-| <img src="docs/screenshots/intro-3.png" alt="Counter intro" /> | <img src="docs/screenshots/intro-4.png" alt="Spotlight intro" /> |
+<img src="docs/screenshots/intro.jpg" alt="SupplyTrust intro: floating logo, wordmark and loading counter" width="800" />
 
 </div>
 
@@ -94,9 +91,9 @@ Procurement officers often manage purchase orders, vendor communication, deliver
 
 ### Week 3 screens
 
-| Approval queue | Reports and analytics | Dark theme |
+| Approval queue | Reports and analytics | Light theme |
 |---|---|---|
-| <img src="docs/screenshots/week3-approvals.png" alt="Approval queue" /> | <img src="docs/screenshots/week3-reports.png" alt="Reports and analytics" /> | <img src="docs/screenshots/week3-dark-dashboard.png" alt="Dark theme dashboard" /> |
+| <img src="docs/screenshots/week3-approvals.png" alt="Approval queue" /> | <img src="docs/screenshots/week3-reports.png" alt="Reports and analytics" /> | <img src="docs/screenshots/week3-light-dashboard.png" alt="Light theme dashboard" /> |
 
 | Order progress | Goods receipt | Inspection |
 |---|---|---|
@@ -106,7 +103,7 @@ Procurement officers often manage purchase orders, vendor communication, deliver
 
 Vendors get their own page showing only their orders, delivery progress, quality feedback and a delivery-date update form.
 
-<img src="docs/screenshots/vendor-portal.png" alt="Vendor portal" width="700" />
+<img src="docs/screenshots/vendor-portal.jpg" alt="Vendor portal" width="700" />
 
 ### My Dashboard
 
@@ -131,7 +128,7 @@ Low-fidelity wireframes for all 12 screens are in [`docs/wireframes.md`](docs/wi
 ## Features
 
 **Built (Week 1)**
-- Four randomised classic intro animations with skip and reduced-motion support
+- Animated intro (floating logo, serif wordmark, outlined counter) with skip and reduced-motion support, plus scroll-reveal motion, counting KPI numbers and a scroll progress line across the app
 - Responsive app shell: collapsible icon-only sidebar (one-tap expand), live alert badges, frosted top bar, skip-to-content link, role-aware navigation
 - Quick search (Ctrl + K) and a notification bell listing delayed and pending orders
 - Demo user switcher (no login needed) with role-based menus
@@ -272,7 +269,7 @@ Order status flow: `Draft -> Pending Approval -> Approved -> Ordered -> Partiall
 | Deployment | **GitHub Pages** (live demo, `gh-pages` branch), hosting service for the REST API when built |
 | Stretch features | PWA offline mode, customisable dashboards, Framer Motion, PDF/CSV export, automated performance monitoring |
 
-Design system: a classic navy and antique-gold palette on an ivory background, a heraldic shield crest logo, Cormorant Garamond serif headings and Inter for the interface, soft layered shadows and distinct semantic colours for approved, pending, delayed, rejected and cancelled states. Accessibility targets WCAG 2.2 AA.
+Design system: a dark editorial theme with a near-black navy page, translucent glass cards, cream text and a single coral accent (`#F4623A`); Bodoni Moda serif headings and Outfit for the interface; a faceted-shield logo (cream and coral planes with an approval check on a navy tile); and distinct semantic colours for approved, pending, delayed, rejected and cancelled states. A cream light theme is available from the header toggle, and dark is the default. Motion respects `prefers-reduced-motion`. Accessibility targets WCAG 2.2 AA.
 
 ## Getting started
 
@@ -296,7 +293,7 @@ Open the address shown in the terminal (usually http://localhost:5173).
 | `npm run coverage` | Run tests with a coverage report |
 | `npm run lint` | Lint the code |
 
-Tip: add `?skipintro` to the URL to bypass the intro, or `?intro=1` to `?intro=4` to preview a specific one. Use **Settings > Reset sample data** to restore the original dataset.
+Tip: add `?skipintro` to the URL to bypass the intro, or `?theme=light` to open in the light theme. Use **Settings > Reset sample data** to restore the original dataset.
 
 ## Project structure
 
@@ -308,13 +305,26 @@ SupplyTrust/
     └── src/
         ├── components/   Reusable UI components and their tests
         ├── pages/        One file per screen
-        ├── state/        React Context (data, current user, toasts, intro)
-        ├── lib/          Derived values and permissions (pure, tested)
+        ├── state/        React Context (data, current user, theme, toasts, intro)
+        ├── lib/          Derived values, permissions and scroll motion (motion.ts)
         ├── data/         Sample dataset
         └── types.ts      Domain interfaces
 ```
 
 See [`docs/architecture.md`](docs/architecture.md) for layers, data model, technology versions and the sample dataset.
+
+## Theme and motion
+
+| Piece | Where |
+|---|---|
+| Colour scale and fonts (the coral accent replaces Tailwind's `teal` scale, so every button and highlight follows it) | `app/src/index.css` |
+| Dark theme, glass cards, pill buttons, motion and intro styles (each rule has a comment) | `app/src/premium.css` |
+| Scroll reveals, scroll progress line and header state | `app/src/lib/motion.ts` |
+| Counting KPI numbers | `app/src/components/CountUp.tsx` |
+| Intro | `app/src/components/SplashScreen.tsx` |
+| Logo mark and wordmark | `app/src/components/Logo.tsx` (static copies: `app/public/favicon.svg`, `docs/assets/logo.svg`) |
+
+The theme choice is saved in LocalStorage (`supplytrust.theme.v2`). Animations are skipped when the system asks for reduced motion and are disabled in print.
 
 ## Customisable dashboard
 
@@ -366,7 +376,7 @@ REST endpoints: `GET /api/health`, `POST /api/seed`, `GET/PUT /api/data`, `GET /
 - [x] Wireframes for all major screens - [`docs/wireframes.md`](docs/wireframes.md)
 - [x] Git repository with documented folder structure - [`docs/architecture.md`](docs/architecture.md)
 - [x] React + Vite + TypeScript setup
-- [x] Tailwind design system (navy / gold theme, accessible status badges)
+- [x] Tailwind design system (dark navy and coral theme, accessible status badges)
 - [x] Routing with role-based navigation
 - [x] Reusable component library with typed props and tests - **28 tests, 93.5% statement coverage** of `src/components` and `src/lib` (the documented coverage scope, set in `app/vite.config.ts`)
 - [x] Responsive dashboard shell checked at phone, tablet and laptop widths

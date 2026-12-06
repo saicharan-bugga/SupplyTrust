@@ -5,13 +5,15 @@
     <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg?v=4" />
     <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
     <link rel="apple-touch-icon" href="%BASE_URL%icon-192.png" />
-    <meta name="theme-color" content="#0a1a30" />
+    <!-- Matches the dark page background so the mobile browser bar blends in -->
+    <meta name="theme-color" content="#05080f" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Fonts: Bodoni Moda (headings) and Outfit (body); the stylesheet loads non-blocking via media=print + onload -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Cormorant+Garamond:wght@500..700&display=swap" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Cormorant+Garamond:wght@500..700&display=swap" media="print" onload="this.media='all'" />
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Cormorant+Garamond:wght@500..700&display=swap" /></noscript>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..700&family=Bodoni+Moda:opsz,wght@6..96,400..700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..700&family=Bodoni+Moda:opsz,wght@6..96,400..700&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..700&family=Bodoni+Moda:opsz,wght@6..96,400..700&display=swap" /></noscript>
     <meta name="description" content="SupplyTrust: multi-vendor purchase orders, goods receipt and quality inspection approvals in one place." />
     <title>SupplyTrust</title>
   </head>

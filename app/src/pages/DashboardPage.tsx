@@ -293,7 +293,7 @@ export function DashboardPage() {
       <section className="st-hero p-6 sm:p-8">
         <div className="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-amber-200">
+            <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-orange-300">
               <Sparkles size={14} aria-hidden /> {today}
             </p>
             <h1 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">
