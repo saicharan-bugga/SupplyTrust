@@ -459,6 +459,8 @@ html.dark .bg-slate-900\/5 { background-color: rgba(255, 255, 255, 0.07) !import
 html.dark .text-slate-900, html.dark .text-slate-800 { color: var(--cream) !important; }  /* main text colour: cream */
 html.dark .text-slate-700 { color: #d9dde6 !important; }  /* secondary text: soft grey-white */
 html.dark .text-slate-600 { color: #b6bdcc !important; }  /* tertiary text: muted grey-blue */
+html.dark .st-icon-btn { color: #F3EADA !important; }  /* header icon buttons (theme toggle, notifications bell): bright cream so they stand out on the dark bar */
+html.dark .st-icon-btn:hover { background: rgba(244, 98, 58, 0.18) !important; color: #ffffff !important; }  /* coral tint and pure white on hover */
 html.dark .text-slate-500, html.dark .text-slate-400 { color: #9aa3b8 !important; }  /* quietest text: dimmer grey-blue */
 html.dark .text-teal-700, html.dark .text-teal-800, html.dark .text-teal-900 { color: #FF8A66 !important; }  /* coloured link/accent text becomes a light coral so it reads on dark */
 html.dark .border-slate-300, html.dark .border-slate-100, html.dark .border-slate-900\/5, html.dark .border-slate-200 { border-color: rgba(255, 255, 255, 0.12) !important; }  /* borders become thin translucent white lines */

@@ -311,7 +311,7 @@ export function AppLayout() {
             type="button"
             // Light/dark toggle button
             onClick={toggleTheme}
-            className="rounded-xl p-2.5 text-slate-600 transition hover:bg-slate-900/5"
+            className="st-icon-btn rounded-xl p-2.5 text-slate-600 transition hover:bg-slate-900/5"
             aria-label={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'}
           >
             {/* Sun icon when dark (click for light), moon when light */}
@@ -324,7 +324,7 @@ export function AppLayout() {
               type="button"
               // Open or close the notifications
               onClick={() => setBell((b) => !b)}
-              className="relative rounded-xl p-2.5 text-slate-600 transition hover:bg-slate-900/5"
+              className="st-icon-btn relative rounded-xl p-2.5 text-slate-600 transition hover:bg-slate-900/5"
               aria-label={`Notifications (${alertCount})`}
               aria-expanded={bell}
             >
