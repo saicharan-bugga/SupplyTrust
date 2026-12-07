@@ -1,10 +1,15 @@
-﻿@import 'tailwindcss';
+﻿/* Load Tailwind CSS v4: gives every utility class used in the components (flex, p-4, text-slate-600 ...) */
+@import 'tailwindcss';
 
+/* Theme tokens: Tailwind turns these CSS variables into utility classes (font-sans, bg-teal-600 ...) */
 @theme {
+  /* Body font: Outfit, falling back to system fonts if it has not loaded */
   --font-sans: 'Outfit', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* Heading font: Bodoni Moda, falling back to other serifs */
   --font-serif: 'Bodoni Moda', 'Playfair Display', Georgia, 'Times New Roman', serif;
   /* Coral scale: the app's classes still say "teal", so redefining the scale here recolours every button, link and highlight at once.
      500-800 are the accent coral (buttons use 700/800, text accents use 800); 50-300 are soft tints for backgrounds. */
+  /* Coral scale named 'teal' (components already use these class names) */
   --color-teal-50: #FFF1EC;
   --color-teal-100: #FFE0D6;
   --color-teal-200: #FFC2AE;
@@ -16,17 +21,20 @@
   --color-teal-800: #C2411C;
   --color-teal-900: #8F2D14;
   --color-teal-950: #4A150A;
+  /* Same coral colours under the 'brand' name */
   --color-brand-50: #FFF1EC;
   --color-brand-100: #FFE0D6;
   --color-brand-500: #F4623A;
   --color-brand-600: #EC5A32;
   --color-brand-700: #E4512A;
   /* Near-black navy inks used by the sidebar, splash and dark surfaces */
+  /* Dark ink colours (the --color-ink-* variables below): navy-black shades used by the sidebar and dark surfaces */
   --color-ink-800: #101c3a;
   --color-ink-900: #0b1226;
   --color-ink-950: #060a14;
 }
 
+/* Page defaults: no margin, near-black background, navy text (light mode), body font */
 body {
   margin: 0;
   background: #05080f;
@@ -34,15 +42,18 @@ body {
   font-family: var(--font-sans);
 }
 
+/* Headings use the serif font with slightly tight letters */
 h1, h2.st-serif, .st-serif {
   font-family: var(--font-serif);
   letter-spacing: -0.005em;
 }
+/* Page title size and weight */
 h1 {
   font-weight: 700;
   font-size: 2.35rem;
   line-height: 1.1;
 }
+/* Thin accent line drawn under every page title */
 h1::after {
   content: '';
   display: block;
@@ -52,37 +63,44 @@ h1::after {
   border-radius: 2px;
   background: linear-gradient(90deg, #FF7A55, #F2E8DA);
 }
+/* Inside the dark hero banner the accent line fades out to the right */
 .st-hero h1::after { background: linear-gradient(90deg, #F2E8DA, rgba(242, 232, 218, 0)); }
 
+/* Visible outline for keyboard users (accessibility) */
 :focus-visible {
   outline: 2px solid #F4623A;
   outline-offset: 2px;
 }
 
 /* ---------- Splash screen ---------- */
+/* Legacy splash background (navy gradient with a blue glow) */
 .st-splash {
   background:
     radial-gradient(60rem 40rem at 50% 38%, rgba(242, 232, 218, 0.28), transparent 60%),
     linear-gradient(160deg, var(--color-ink-950), var(--color-ink-900) 55%, #16275a);
   transition: opacity 0.6s ease, transform 0.6s ease;
 }
+/* Exit state of the legacy splash: fade out and grow slightly */
 .st-splash-out {
   opacity: 0;
   transform: scale(1.04);
   pointer-events: none;
 }
 
+/* Stroke-drawing animation: the line starts hidden and is drawn on (length/delay come from --len and --delay) */
 .st-draw {
   stroke-dasharray: var(--len);
   stroke-dashoffset: var(--len);
   animation: st-draw 0.9s ease forwards;
   animation-delay: var(--delay);
 }
+/* Animate the dash offset to 0 so the stroke appears to be drawn */
 @keyframes st-draw {
   to {
     stroke-dashoffset: 0;
   }
 }
+/* Shimmering gradient text (moving highlight across the letters) */
 .st-gold-text {
   background: linear-gradient(100deg, #FBF6EE 0%, #FF7A55 35%, #F4623A 60%, #F2E8DA 100%);
   background-size: 220% 100%;
@@ -91,17 +109,20 @@ h1::after {
   color: transparent;
   animation: st-shimmer 3.5s ease-in-out infinite;
 }
+/* Slide the gradient from left to right and back */
 @keyframes st-shimmer {
   50% {
     background-position: 100% 0;
   }
 }
+/* Small star that twinkles on and off */
 .st-sparkle {
   transform-box: fill-box;
   transform-origin: center;
   opacity: 0;
   animation: st-twinkle 2.2s ease-in-out 2s infinite;
 }
+/* Scale and rotate the sparkle while fading it in and out */
 @keyframes st-twinkle {
   0%,
   100% {
@@ -113,6 +134,7 @@ h1::after {
     transform: scale(1.2) rotate(45deg);
   }
 }
+/* Thin ring that circles the logo */
 .st-orbit {
   position: absolute;
   inset: -14px;
@@ -122,6 +144,7 @@ h1::after {
   border-right-color: transparent;
   animation: st-spin 3.2s linear infinite;
 }
+/* Second, larger ring spinning the opposite way and slower */
 .st-orbit-2 {
   inset: -26px;
   border-color: rgba(242, 232, 218, 0.25);
@@ -130,16 +153,19 @@ h1::after {
   animation-duration: 5s;
   animation-direction: reverse;
 }
+/* Rotate a full turn */
 @keyframes st-spin {
   to {
     transform: rotate(360deg);
   }
 }
+/* Logo tile pops in when the logo is animated */
 .st-badge-in {
   transform-box: fill-box;
   transform-origin: center;
   animation: st-pop 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
 }
+/* Logo shield pops in after a delay (--delay) */
 .st-pop-node {
   transform-box: fill-box;
   transform-origin: center;
@@ -147,6 +173,7 @@ h1::after {
   animation: st-node-pop 0.45s cubic-bezier(0.2, 1.4, 0.4, 1) forwards;
   animation-delay: var(--delay);
 }
+/* Grow from nothing to full size while fading in */
 @keyframes st-node-pop {
   from {
     transform: scale(0);
@@ -157,37 +184,44 @@ h1::after {
   }
 }
 
+/* Glow behind the logo: pop in once, then pulse forever */
 .st-halo {
   animation: st-pop 0.8s cubic-bezier(0.2, 0.9, 0.3, 1.3) both, st-glow 2.4s ease-in-out 1s infinite;
 }
+/* Start small and transparent */
 @keyframes st-pop {
   from {
     transform: scale(0.6);
     opacity: 0;
   }
 }
+/* Brighten the drop shadow halfway through the loop */
 @keyframes st-glow {
   50% {
     filter: drop-shadow(0 0 22px rgba(242, 232, 218, 0.55));
   }
 }
 
+/* One letter of an animated word: starts hidden and low */
 .st-letter {
   display: inline-block;
   opacity: 0;
   transform: translateY(14px);
   animation: st-letter 0.5s ease forwards;
 }
+/* Letter rises into place */
 @keyframes st-letter {
   to {
     opacity: 1;
     transform: none;
   }
 }
+/* Tagline fades in late */
 .st-tagline {
   opacity: 0;
   animation: st-fade-up 0.7s ease 2.3s forwards;
 }
+/* Move up 8px while fading in */
 @keyframes st-fade-up {
   from {
     transform: translateY(8px);
@@ -197,16 +231,19 @@ h1::after {
     transform: none;
   }
 }
+/* Loading bar that fills from 0 to 100% width */
 .st-bar {
   width: 0;
   animation: st-bar 3.2s cubic-bezier(0.4, 0, 0.2, 1) 0.2s forwards;
 }
+/* Grow to full width */
 @keyframes st-bar {
   to {
     width: 100%;
   }
 }
 
+/* Dashed line used in illustrations; it marches along its path */
 .st-route {
   fill: none;
   stroke: #FF7A55;
@@ -214,26 +251,31 @@ h1::after {
   stroke-dasharray: 6 10;
   animation: st-dash 2.4s linear infinite;
 }
+/* Second route line, slightly slower */
 .st-route-2 {
   stroke: #FF7A55;
   animation-duration: 3.2s;
 }
+/* Shift the dashes so they appear to move */
 @keyframes st-dash {
   to {
     stroke-dashoffset: -64;
   }
 }
+/* Dot on a route line that fades in */
 .st-node {
   fill: #FF7A55;
   opacity: 0;
   animation: st-node 0.5s ease forwards;
 }
+/* Fade to visible */
 @keyframes st-node {
   to {
     opacity: 1;
   }
 }
 
+/* Accessibility: for people who ask their system for less motion, make every animation and transition effectively instant */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -244,6 +286,7 @@ h1::after {
   }
 }
 
+/* Section headings: serif, bold, medium size */
 h2 {
   font-family: var(--font-serif);
   font-weight: 700;
@@ -251,4 +294,5 @@ h2 {
   letter-spacing: 0;
 }
 
+/* The old intro screen has no accent line under its title */
 .sp h1::after { display: none; }

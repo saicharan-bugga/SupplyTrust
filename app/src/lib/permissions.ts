@@ -1,5 +1,7 @@
+// Role type from the shared types
 import type { Role } from '../types'
 
+// Every individual action that can be allowed or blocked
 export type Permission =
   | 'order.create'
   | 'order.edit'
@@ -12,6 +14,7 @@ export type Permission =
   | 'reports.view'
   | 'audit.view'
 
+// Which permissions each role has (the single source of truth for 'who can do what')
 const MATRIX: Record<Role, Permission[]> = {
   procurement_officer: ['order.create', 'order.edit', 'order.cancel', 'inspection.decide', 'vendor.manage', 'reports.view', 'audit.view'],
   procurement_manager: ['reports.view', 'inspection.decide', 'audit.view'],
@@ -20,16 +23,20 @@ const MATRIX: Record<Role, Permission[]> = {
   warehouse_receiver: ['receipt.record'],
 }
 
+// True if the role has the permission
 export const can = (role: Role, permission: Permission): boolean => MATRIX[role].includes(permission)
 
+// One sidebar menu entry
 export interface NavItem {
   to: string
   label: string
   roles: Role[]
 }
 
+// Shortcut: every role
 const ALL: Role[] = ['procurement_officer', 'procurement_manager', 'vendor', 'quality_inspector', 'warehouse_receiver']
 
+// The sidebar menu: path, label and which roles see it
 export const NAV_ITEMS: NavItem[] = [
   { to: '/', label: 'Dashboard', roles: ALL },
   { to: '/my-dashboard', label: 'My Dashboard', roles: ALL },
@@ -44,6 +51,7 @@ export const NAV_ITEMS: NavItem[] = [
   { to: '/settings', label: 'Settings', roles: ALL },
 ]
 
+// Plain-English description of each permission (shown on the Profile page)
 export const PERMISSION_LABELS: Record<Permission, string> = {
   'order.create': 'Create purchase orders',
   'order.edit': 'Edit draft and pending orders',
@@ -57,4 +65,5 @@ export const PERMISSION_LABELS: Record<Permission, string> = {
   'audit.view': 'View the audit log',
 }
 
+// All permissions of a role
 export const permissionsFor = (role: Role): Permission[] => MATRIX[role]

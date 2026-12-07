@@ -1,12 +1,20 @@
+<!-- Standard HTML5 page -->
 <!doctype html>
+<!-- Page language is English (helps screen readers) -->
 <html lang="en">
+  <!-- Invisible page settings -->
   <head>
+    <!-- Use UTF-8 so ₹ and other symbols display correctly -->
     <meta charset="UTF-8" />
+    <!-- Browser-tab icon (?v=4 forces a refresh when the logo changes) -->
     <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg?v=4" />
+    <!-- Web app manifest: lets the app be installed like a phone app -->
     <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <!-- Home-screen icon on iPhones -->
     <link rel="apple-touch-icon" href="%BASE_URL%icon-192.png" />
     <!-- Matches the dark page background so the mobile browser bar blends in -->
     <meta name="theme-color" content="#05080f" />
+    <!-- Make the page fit phone screens -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Fonts: Bodoni Moda (headings) and Outfit (body); the stylesheet loads non-blocking via media=print + onload -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -14,11 +22,16 @@
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..700&family=Bodoni+Moda:opsz,wght@6..96,400..700&display=swap" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..700&family=Bodoni+Moda:opsz,wght@6..96,400..700&display=swap" media="print" onload="this.media='all'" />
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..700&family=Bodoni+Moda:opsz,wght@6..96,400..700&display=swap" /></noscript>
+    <!-- Description shown by search engines -->
     <meta name="description" content="SupplyTrust: multi-vendor purchase orders, goods receipt and quality inspection approvals in one place." />
+    <!-- Text on the browser tab -->
     <title>SupplyTrust</title>
   </head>
+  <!-- Visible part of the page -->
   <body>
+    <!-- Empty container: React draws the whole app here -->
     <div id="root"></div>
+    <!-- Starts the app (src/main.tsx) -->
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
